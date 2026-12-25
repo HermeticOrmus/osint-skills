@@ -50,7 +50,7 @@ Full content: [`CLAUDE.md`](CLAUDE.md).
 
 ## Install
 
-One line, from a shell. It adds this repo as a plugin marketplace and installs the plugin (Claude Code 2.1.275 or later):
+One line, from a shell. It adds this repo as a plugin marketplace and installs the plugin (Claude Code 2.1.292 or later):
 
 ```bash
 claude plugin install osint-skills --marketplace HermeticOrmus/osint-skills
