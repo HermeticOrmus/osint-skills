@@ -1,0 +1,12 @@
+{
+  "name": "osint-skills",
+  "description": "One skill for OSINT research on public sources: five waves from surface map to a cited briefing",
+  "author": {
+    "name": "HermeticOrmus",
+    "url": "https://github.com/HermeticOrmus"
+  },
+  "homepage": "https://github.com/HermeticOrmus/osint-skills",
+  "repository": "https://github.com/HermeticOrmus/osint-skills",
+  "license": "MIT",
+  "keywords": ["osint", "research", "due-diligence", "briefing", "skills"]
+}

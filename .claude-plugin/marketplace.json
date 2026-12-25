@@ -1,0 +1,15 @@
+{
+  "name": "osint-skills",
+  "description": "One skill for OSINT research on public sources with Claude Code",
+  "owner": {
+    "name": "HermeticOrmus",
+    "url": "https://github.com/HermeticOrmus"
+  },
+  "plugins": [
+    {
+      "name": "osint-skills",
+      "source": "./",
+      "description": "One skill for OSINT research on public sources: five waves from surface map to a cited briefing"
+    }
+  ]
+}
