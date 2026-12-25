@@ -17,6 +17,8 @@
 
 ---
 
+**Install in one line:** see [Install](#install).
+
 > **A single `CLAUDE.md` for OSINT (Open-Source Intelligence) research methodology — multi-wave investigative spiral with structured intel briefing output.**
 
 ## The methodology
@@ -48,11 +50,48 @@ Full content: [`CLAUDE.md`](CLAUDE.md).
 
 ## Install
 
+One line, from a shell. It adds this repo as a plugin marketplace and installs the plugin (Claude Code 2.1.275 or later):
+
+```bash
+claude plugin install osint-skills --marketplace HermeticOrmus/osint-skills
+```
+
+The same in two steps:
+
+```bash
+claude plugin marketplace add HermeticOrmus/osint-skills
+claude plugin install osint-skills@osint-skills
+```
+
+Check what it loaded. The component inventory reads `Skills (1)  osint`; in a session the skill is `/osint-skills:osint`:
+
+```bash
+claude plugin details osint-skills
+```
+
+The [`skills` CLI](https://skills.sh/docs) lists the skill and installs it into the current project:
+
+```bash
+npx skills add HermeticOrmus/osint-skills --list
+npx skills add HermeticOrmus/osint-skills
+```
+
+### Manual copy (fallback)
+
+The skill, copied by hand:
+
+```bash
+git clone https://github.com/HermeticOrmus/osint-skills.git
+mkdir -p ~/.claude/skills && cp -r osint-skills/skills/osint ~/.claude/skills/
+```
+
+Or only the `CLAUDE.md`, in your project root:
+
 ```bash
 curl -o CLAUDE.md https://raw.githubusercontent.com/HermeticOrmus/osint-skills/main/CLAUDE.md
 ```
 
-Or as a [Claude Code skill](skills/osint/) or [Cursor rule](.cursor/rules/osint.mdc).
+Or as a [Cursor rule](.cursor/rules/osint.mdc).
 
 ## When to use
 
